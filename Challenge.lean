@@ -9,7 +9,7 @@ public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 public import Mathlib.Topology.MetricSpace.Pseudo.Defs
 
-public section
+@[expose] public section
 
 /-!
 # Finite-jet determination of small-time local controllability in four dimensions
